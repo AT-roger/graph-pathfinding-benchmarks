@@ -1,3 +1,7 @@
-# Notebooks Julia exportados pelo Jupyter incluem metadados e saídas.
+# Linguagens dos scripts que compõem o projeto.
+*.jl linguist-language=Julia linguist-detectable
+*.py linguist-language=Python linguist-detectable
+
+# Os notebooks Julia incluem metadados e saídas do Jupyter.
 /ap1/LOJulia.ipynb -linguist-detectable
 /ap2/DijktrainJulia.ipynb -linguist-detectable
